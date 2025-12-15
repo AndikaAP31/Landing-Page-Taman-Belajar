@@ -140,12 +140,6 @@ Project ini adalah private project. Semua hak cipta dilindungi.
 
 Project ini adalah project pribadi. Jika Anda ingin berkontribusi atau melaporkan bug, silakan buat issue di repository.
 
-## 📞 Support
-
-Untuk pertanyaan atau dukungan, silakan hubungi melalui:
-- Email: [your-email@example.com]
-- Website: [your-website.com]
-
 ---
 
 **Dibuat dengan ❤️ menggunakan React dan TypeScript**
